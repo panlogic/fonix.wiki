@@ -1,0 +1,7 @@
+#Methods
+
+##getClient
+
+##sendSMS
+
+##chargeSMS
